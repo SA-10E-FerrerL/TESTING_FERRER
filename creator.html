@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Meet the Creator</title>
+
+    <!-- CSS  -->
+
+    <style>
+        body {
+            background-image:
+                linear-gradient(135deg, rgba(232, 245, 233, 0.35), rgba(227, 242, 253, 0.35)),
+                url("../1 SW/SCICLUBBG.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            font-family: 'Poppins', 'Arial', sans-serif;
+            color: #344b3b;
+            padding: 20px 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.76);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 28px;
+            padding: 10px;
+            margin: 0 20px 30px;
+            animation: slideDown 0.8s ease both;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #344b3b;
+            font-weight: 500;
+            margin: 0 8px;
+            padding: 6px 14px;
+            border-radius: 14px;
+            transition: color 0.3s ease, background 0.3s ease, transform 0.25s ease;
+        }
+
+        .navbar a:hover {
+            color: #1a6d4a;
+            background: rgba(220, 244, 226, 0.85);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 900px;
+            animation: fadeIn 0.9s ease both;
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.76);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 28px;
+            padding: 35px;
+            box-shadow: 0 14px 35px rgba(30, 70, 50, 0.15);
+        }
+
+        .avatar {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #e0f4e5, #e3f2fd);
+            border: 5px solid white;
+            box-shadow: 0 8px 22px rgba(25, 135, 84, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            overflow: hidden;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .title {
+            color: #198754;
+            font-weight: 800;
+            letter-spacing: -1px;
+            text-align: center;
+            animation: slideDown 0.8s ease both;
+        }
+
+        .subtitle {
+            color: #64776b;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        hr {
+            border-color: #d0ebd8;
+            opacity: 1;
+        }
+
+        .section-title {
+            color: #198754;
+            font-weight: 800;
+            font-size: 1.15rem;
+            padding: 10px 14px;
+            margin: 30px 0 15px;
+            background: linear-gradient(90deg, rgba(224, 244, 229, 0.95), rgba(241, 251, 243, 0.8));
+            border-left: 5px solid #36a269;
+            border-radius: 8px 13px 13px 8px;
+        }
+
+        .info-card {
+            background: rgba(240, 251, 242, 0.78);
+            border: 1px solid rgba(220, 239, 225, 0.85);
+            border-radius: 22px;
+            padding: 22px;
+            height: 100%;
+            box-shadow: 0 6px 18px rgba(70, 130, 90, 0.07);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 26px rgba(25, 135, 84, 0.18);
+        }
+
+        .info-card .icon {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .info-card h5 {
+            color: #198754;
+            font-weight: 700;
+        }
+
+        .info-card p {
+            color: #456451;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .quote-box {
+            background: rgba(228, 245, 233, 0.9);
+            border: 1px solid #d0ebd8;
+            border-radius: 20px;
+            padding: 28px;
+            text-align: center;
+            color: #198754;
+            font-size: 1.15rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .quote-box small {
+            display: block;
+            margin-top: 10px;
+            font-style: normal;
+            color: #64776b;
+        }
+
+        .footer-text {
+            text-align: center;
+            color: #64776b;
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50%      { transform: translateY(-7px); }
+        }
+
+        @media (max-width: 576px) {
+            body { padding: 10px 0; background-attachment: scroll; }
+            .navbar { flex-wrap: wrap; margin: 0 10px 20px; }
+            .main-card { padding: 22px; border-radius: 20px; }
+            .avatar { width: 140px; height: 140px; }
+            .title { font-size: 1.8rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+ <!-- HTML CODE -->
+<body>
+
+    <nav class="navbar">
+        <a href="../1 SW/index.html">Home</a>
+        <a href="../2 SKILLS_TEST/element_checker.html">Element Checker</a>
+        <a href="../3 DRILL 2/members.html">Members</a>
+        <a href="../4 PROJECT/creator.html">Creator</a>
+    </nav>
+
+    <div class="container">
+        <div class="main-card">
+
+            <div class="avatar">
+                <img src="pfp.png" alt="My photo" onerror="this.style.display='none'">
+            </div>
+
+            <h1 class="title">Larissa Julia Ferrer</h1>
+            <p class="subtitle">
+                • Grade 10 Science Club Member • Aspiring Doctor • Medicurio Creator
+            </p>
+
+            <hr>
+
+            <h3 class="section-title">About Me</h3>
+            <p style="line-height: 1.9;">
+                Bonjour, I am Larissa Ferrer! I am currently 15 years old and in Grade 10. I am a member of the Science Club and aspire to become a doctor. I love learning new things, especially in the fields of science and medicine. In my free time, I enjoy reading, drawing, and exploring new hobbies. I created Medicurio as a fun project to combine my interests in science and technology!
+            </p>
+<!-- Next Section-->
+            <h3 class="section-title">Interests and Hobbies</h3>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <span class="icon">📗</span>
+                        <h5>Interest 1</h5>
+                        <p> Reading (˶>⩊<˶) </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <span class="icon">🎥</span>
+                        <h5>Interest 2</h5>
+                        <p>Creating Youtube Content (˶>⩊<˶) </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <span class="icon">🎤</span>
+                        <h5>Interest 3</h5>
+                        <p>Singing and Dancing </p>
+                    </div>
+                </div>
+            </div>
+
+<!--  Section 3 -->
+            <h3 class="section-title">My Dreams</h3>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="info-card">
+                        <span class="icon">🌟</span>
+                        <h5>Dream Career</h5>
+                        <p>I want to become a doctor and help people.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="info-card">
+                        <span class="icon">✈️</span>
+                        <h5>Dream Goals</h5>
+                        <p>I want to visit Paris and become a doctor, while earning a silver play button.</p>
+                    </div>
+                </div>
+            </div>
+<!--  My favorite quote from my all time favorite series-->
+            <h3 class="section-title">Favorite Quote</h3>
+            <div class="quote-box">
+                "You can't take my charm, you can't take my humor... nothing you can take was ever worth keeping"
+                <small>— Lucy Gray, The Ballad of Songbirds and Snakes </small>
+            </div>
+
+            <p class="footer-text">
+                Skills Test • 2nd Quarter • Larissa Julia Ferrer
+            </p>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

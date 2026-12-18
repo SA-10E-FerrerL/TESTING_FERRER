@@ -1,0 +1,248 @@
+/* GENERAL PAGE */
+body {
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(232, 245, 233, 0.35),
+            rgba(227, 242, 253, 0.35)
+        ),
+        url("../1 SW/SCICLUBBG.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    font-family: 'Poppins', 'Arial', sans-serif;
+    color: #344b3b;
+    padding: 20px 0;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.76);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 28px;
+    padding: 10px;
+    margin: 0 20px 30px;
+    animation: slideDown 0.8s ease both;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #344b3b;
+    font-weight: 500;
+    margin: 0 8px;
+    padding: 6px 14px;
+    border-radius: 14px;
+    transition: color 0.3s ease,
+                background 0.3s ease,
+                transform 0.25s ease;
+}
+
+.navbar a:hover {
+    color: #1a6d4a;
+    background: rgba(220, 244, 226, 0.85);
+    transform: translateY(-2px);
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 900px;
+    animation: fadeIn 0.9s ease both;
+}
+
+/* MAIN CARD */
+.card {
+    background: rgba(255, 255, 255, 0.76);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 14px 35px rgba(30, 70, 50, 0.15);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 45px rgba(30, 70, 50, 0.23);
+}
+
+/* CARD HEADER (overrides Bootstrap's bg-primary) */
+.card-header {
+    background: linear-gradient(135deg, #198754, #35a66a) !important;
+    color: white !important;
+    border-bottom: none;
+}
+
+.card-header h2 {
+    font-weight: 800;
+    letter-spacing: -1px;
+    animation: slideDown 0.8s ease both;
+}
+
+.card-header p {
+    opacity: 0.92;
+}
+
+/* INSTRUCTIONS BOX */
+.alert-info {
+    background: rgba(240, 251, 242, 0.78);
+    border: 1px solid rgba(220, 239, 225, 0.85);
+    border-radius: 18px;
+    color: #456451;
+    line-height: 1.7;
+    box-shadow: 0 6px 18px rgba(70, 130, 90, 0.07);
+}
+
+/* FORM */
+.form-label {
+    color: #344b3b;
+}
+
+.form-control {
+    border: 1px solid #d7e5da;
+    border-radius: 12px;
+    padding: 12px 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.form-control:focus {
+    border-color: #48a86e;
+    box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.12);
+    transform: translateY(-1px);
+}
+
+/* BUTTON */
+.btn-success {
+    background: linear-gradient(135deg, #198754, #35a66a);
+    border: none;
+    border-radius: 13px;
+    padding: 12px 24px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    box-shadow: 0 5px 14px rgba(25, 135, 84, 0.2);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #157347, #278d56);
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(25, 135, 84, 0.28);
+}
+
+.btn-success:active {
+    transform: scale(0.97);
+}
+
+/* DIVIDER AND RESULT HEADING */
+hr {
+    border-color: #d0ebd8;
+    opacity: 1;
+}
+
+h5.text-primary {
+    color: #198754 !important;
+    font-weight: 800;
+}
+
+/* RESULTS PANEL */
+#result {
+    background: rgba(248, 255, 249, 0.84);
+    color: #214d32;
+    border: 1px solid rgba(220, 239, 225, 0.85);
+    border-radius: 20px;
+    padding: 25px;
+    min-height: 70px;
+    line-height: 1.8;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 8px 22px rgba(50, 100, 70, 0.08);
+    animation: fadeIn 0.7s ease both;
+}
+
+/* FOOTER */
+.card-footer {
+    background: rgba(228, 245, 233, 0.9) !important;
+    border-top: 1px solid #d0ebd8;
+    color: #64776b;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    body {
+        padding: 10px 0;
+        background-attachment: scroll;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        margin: 0 10px 20px;
+    }
+
+    .card {
+        border-radius: 20px;
+    }
+
+    #result {
+        padding: 16px;
+    }
+
+    .card-header h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
